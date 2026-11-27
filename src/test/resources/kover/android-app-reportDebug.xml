@@ -1,0 +1,70 @@
+<?xml version="1.0" ?>
+<report name="Kover Gradle Plugin XML report for :app">
+<package name="com/fixture/app">
+<class name="com/fixture/app/Screen" sourcefilename="Screen.kt">
+<method name="Rows" desc="(Ljava/util/List;Lkotlin/jvm/functions/Function1;Landroidx/compose/runtime/Composer;I)V">
+<counter type="INSTRUCTION" missed="8" covered="140"/>
+<counter type="BRANCH" missed="6" covered="4"/>
+<counter type="LINE" missed="0" covered="5"/>
+</method>
+<method name="untestedReducer" desc="(ILjava/lang/String;)I">
+<counter type="INSTRUCTION" missed="33" covered="0"/>
+<counter type="BRANCH" missed="13" covered="0"/>
+<counter type="LINE" missed="8" covered="0"/>
+</method>
+<method name="Rows$lambda$0$0$0" desc="(ILkotlin/jvm/functions/Function1;)Lkotlin/Unit;">
+<counter type="INSTRUCTION" missed="0" covered="16"/>
+<counter type="BRANCH" missed="0" covered="2"/>
+<counter type="LINE" missed="0" covered="1"/>
+</method>
+<method name="Row" desc="(ILkotlin/jvm/functions/Function0;Landroidx/compose/runtime/Composer;I)V">
+<counter type="INSTRUCTION" missed="8" covered="102"/>
+<counter type="BRANCH" missed="6" covered="4"/>
+<counter type="LINE" missed="0" covered="4"/>
+</method>
+<method name="&lt;init&gt;" desc="(Ljava/util/List;)V">
+<counter type="INSTRUCTION" missed="0" covered="5"/>
+<counter type="BRANCH" missed="0" covered="0"/>
+<counter type="LINE" missed="0" covered="1"/>
+</method>
+<counter type="INSTRUCTION" missed="49" covered="263"/>
+<counter type="BRANCH" missed="25" covered="10"/>
+<counter type="LINE" missed="8" covered="11"/>
+<counter type="METHOD" missed="1" covered="4"/>
+</class>
+<sourcefile name="Screen.kt">
+<line nr="6" mi="0" ci="5" mb="0" cb="0"/>
+<line nr="8" mi="8" ci="82" mb="6" cb="4"/>
+<line nr="9" mi="0" ci="5" mb="0" cb="0"/>
+<line nr="10" mi="0" ci="40" mb="0" cb="0"/>
+<line nr="11" mi="0" ci="16" mb="0" cb="2"/>
+<line nr="13" mi="0" ci="1" mb="0" cb="0"/>
+<line nr="14" mi="0" ci="12" mb="0" cb="0"/>
+<line nr="17" mi="8" ci="74" mb="6" cb="4"/>
+<line nr="18" mi="0" ci="9" mb="0" cb="0"/>
+<line nr="19" mi="0" ci="7" mb="0" cb="0"/>
+<line nr="20" mi="0" ci="12" mb="0" cb="0"/>
+<line nr="23" mi="10" ci="0" mb="4" cb="0"/>
+<line nr="24" mi="9" ci="0" mb="4" cb="0"/>
+<line nr="25" mi="5" ci="0" mb="2" cb="0"/>
+<line nr="26" mi="2" ci="0" mb="3" cb="0"/>
+<line nr="27" mi="2" ci="0" mb="0" cb="0"/>
+<line nr="28" mi="2" ci="0" mb="0" cb="0"/>
+<line nr="29" mi="2" ci="0" mb="0" cb="0"/>
+<line nr="30" mi="1" ci="0" mb="0" cb="0"/>
+<counter type="INSTRUCTION" missed="49" covered="263"/>
+<counter type="BRANCH" missed="25" covered="10"/>
+<counter type="LINE" missed="8" covered="11"/>
+</sourcefile>
+<counter type="INSTRUCTION" missed="49" covered="263"/>
+<counter type="BRANCH" missed="25" covered="10"/>
+<counter type="LINE" missed="8" covered="11"/>
+<counter type="METHOD" missed="1" covered="4"/>
+<counter type="CLASS" missed="0" covered="1"/>
+</package>
+<counter type="INSTRUCTION" missed="49" covered="263"/>
+<counter type="BRANCH" missed="25" covered="10"/>
+<counter type="LINE" missed="8" covered="11"/>
+<counter type="METHOD" missed="1" covered="4"/>
+<counter type="CLASS" missed="0" covered="1"/>
+</report>

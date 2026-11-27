@@ -1,0 +1,22 @@
+#!/bin/sh
+set -eu
+
+home=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+install="$home/build/install/crap4kotlin"
+launcher="$install/bin/crap4kotlin"
+stamp="$install/.built"
+
+stale() {
+    [ ! -x "$launcher" ] && return 0
+    [ ! -f "$stamp" ] && return 0
+    [ -n "$(find "$home/src/main" "$home/build.gradle.kts" "$home/settings.gradle.kts" "$home/gradle" \
+        -newer "$stamp" -print 2>/dev/null | head -n 1)" ]
+}
+
+if stale; then
+    echo "crap4kotlin: building the tool (first run or sources changed)" >&2
+    "$home/gradlew" -p "$home" --quiet installDist >&2
+    touch "$stamp"
+fi
+
+exec "$launcher" "$@"

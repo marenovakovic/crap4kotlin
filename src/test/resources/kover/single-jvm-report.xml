@@ -1,0 +1,107 @@
+<?xml version="1.0" ?>
+<report name="Kover Gradle Plugin XML report for :">
+<package name="demo">
+<class name="demo/Cart" sourcefilename="Pricing.kt">
+<method name="total" desc="()I">
+<counter type="INSTRUCTION" missed="0" covered="42"/>
+<counter type="BRANCH" missed="0" covered="6"/>
+<counter type="LINE" missed="0" covered="1"/>
+</method>
+<method name="getEmpty" desc="()Z">
+<counter type="INSTRUCTION" missed="3" covered="0"/>
+<counter type="BRANCH" missed="0" covered="0"/>
+<counter type="LINE" missed="1" covered="0"/>
+</method>
+<method name="of" desc="([I)Ldemo/Cart;">
+<counter type="INSTRUCTION" missed="0" covered="0"/>
+<counter type="BRANCH" missed="0" covered="0"/>
+<counter type="LINE" missed="1" covered="0"/>
+</method>
+<method name="&lt;init&gt;" desc="(Ljava/util/List;)V">
+<counter type="INSTRUCTION" missed="0" covered="5"/>
+<counter type="BRANCH" missed="0" covered="0"/>
+<counter type="LINE" missed="0" covered="1"/>
+</method>
+<counter type="INSTRUCTION" missed="3" covered="47"/>
+<counter type="BRANCH" missed="0" covered="6"/>
+<counter type="LINE" missed="2" covered="2"/>
+<counter type="METHOD" missed="2" covered="2"/>
+</class>
+<class name="demo/Cart$Companion" sourcefilename="Pricing.kt">
+<method name="of" desc="([I)Ldemo/Cart;">
+<counter type="INSTRUCTION" missed="0" covered="5"/>
+<counter type="BRANCH" missed="0" covered="0"/>
+<counter type="LINE" missed="0" covered="1"/>
+</method>
+<counter type="INSTRUCTION" missed="0" covered="5"/>
+<counter type="BRANCH" missed="0" covered="0"/>
+<counter type="LINE" missed="0" covered="1"/>
+<counter type="METHOD" missed="0" covered="1"/>
+</class>
+<class name="demo/Cart$Line" sourcefilename="Pricing.kt">
+<method name="cost" desc="(I)I">
+<counter type="INSTRUCTION" missed="1" covered="7"/>
+<counter type="BRANCH" missed="1" covered="1"/>
+<counter type="LINE" missed="0" covered="2"/>
+</method>
+<method name="&lt;init&gt;" desc="(I)V">
+<counter type="INSTRUCTION" missed="0" covered="7"/>
+<counter type="BRANCH" missed="0" covered="0"/>
+<counter type="LINE" missed="0" covered="1"/>
+</method>
+<counter type="INSTRUCTION" missed="1" covered="14"/>
+<counter type="BRANCH" missed="1" covered="1"/>
+<counter type="LINE" missed="0" covered="3"/>
+<counter type="METHOD" missed="0" covered="2"/>
+</class>
+<class name="demo/PricingRules" sourcefilename="Pricing.kt">
+<method name="discount" desc="(IZ)I">
+<counter type="INSTRUCTION" missed="0" covered="11"/>
+<counter type="BRANCH" missed="0" covered="6"/>
+<counter type="LINE" missed="0" covered="3"/>
+</method>
+<method name="untested" desc="(III)I">
+<counter type="INSTRUCTION" missed="19" covered="0"/>
+<counter type="BRANCH" missed="8" covered="0"/>
+<counter type="LINE" missed="8" covered="0"/>
+</method>
+<counter type="INSTRUCTION" missed="19" covered="11"/>
+<counter type="BRANCH" missed="8" covered="6"/>
+<counter type="LINE" missed="8" covered="3"/>
+<counter type="METHOD" missed="1" covered="1"/>
+</class>
+<sourcefile name="Pricing.kt">
+<line nr="10" mi="0" ci="6" mb="0" cb="4"/>
+<line nr="11" mi="0" ci="4" mb="0" cb="2"/>
+<line nr="12" mi="0" ci="1" mb="0" cb="0"/>
+<line nr="16" mi="3" ci="0" mb="2" cb="0"/>
+<line nr="17" mi="4" ci="0" mb="2" cb="0"/>
+<line nr="18" mi="1" ci="0" mb="0" cb="0"/>
+<line nr="20" mi="4" ci="0" mb="2" cb="0"/>
+<line nr="21" mi="2" ci="0" mb="2" cb="0"/>
+<line nr="22" mi="2" ci="0" mb="0" cb="0"/>
+<line nr="23" mi="2" ci="0" mb="0" cb="0"/>
+<line nr="24" mi="1" ci="0" mb="0" cb="0"/>
+<line nr="28" mi="0" ci="5" mb="0" cb="0"/>
+<line nr="29" mi="0" ci="42" mb="0" cb="6"/>
+<line nr="32" mi="3" ci="0" mb="0" cb="0"/>
+<line nr="34" mi="0" ci="7" mb="0" cb="0"/>
+<line nr="36" mi="1" ci="3" mb="1" cb="1"/>
+<line nr="37" mi="0" ci="4" mb="0" cb="0"/>
+<line nr="43" mi="0" ci="5" mb="0" cb="0"/>
+<counter type="INSTRUCTION" missed="23" covered="77"/>
+<counter type="BRANCH" missed="9" covered="13"/>
+<counter type="LINE" missed="10" covered="9"/>
+</sourcefile>
+<counter type="INSTRUCTION" missed="23" covered="77"/>
+<counter type="BRANCH" missed="9" covered="13"/>
+<counter type="LINE" missed="10" covered="9"/>
+<counter type="METHOD" missed="3" covered="6"/>
+<counter type="CLASS" missed="0" covered="4"/>
+</package>
+<counter type="INSTRUCTION" missed="23" covered="77"/>
+<counter type="BRANCH" missed="9" covered="13"/>
+<counter type="LINE" missed="10" covered="9"/>
+<counter type="METHOD" missed="3" covered="6"/>
+<counter type="CLASS" missed="0" covered="4"/>
+</report>

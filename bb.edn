@@ -1,0 +1,10 @@
+{:tasks
+ {crap4kotlin
+  {:doc "Run crap4kotlin on the Gradle project in the current directory"
+   :requires ([babashka.fs :as fs])
+   :task (let [config (or (System/getProperty "babashka.config") *file*)
+               home (fs/parent (fs/absolutize config))
+               launcher (str (fs/path home "scripts" "crap4kotlin"))
+               process (doto (ProcessBuilder. ^java.util.List (into [launcher] *command-line-args*))
+                         (.inheritIO))]
+           (System/exit (.waitFor (.start process))))}}}
